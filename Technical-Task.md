@@ -4,15 +4,15 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
 <p align="center"><strong>Кафедра вычислительных систем</strong></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>&nbsp;&nbsp;</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
 <p align="center"><strong>ТЕХНИЧЕСКОЕ ЗАДАНИЕ</strong></p>
 <p align="center"><strong>по дисциплине</strong></p>
 <p align="center"><strong>«Технологии разработки программного обеспечения»</strong></p>
 <p align="center"><strong>на тему “Генератор турнирной сетки”</strong></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
 <p align="right"><strong>Выполнили: </strong></p>
-<p align="right">Студенты гр. ИС-641</p>
+<p align="right">Студенты гр. ИС-641:</p>
 <p align="right">Сергеев А.</p>
 <p align="right">Чедуров А.</p>
 <p align="right">Меньшиков И.</p>
