@@ -16,7 +16,8 @@
 <p align="right">Сергеев А.</p>
 <p align="right">Чедуров А.</p>
 <p align="right">Меньшиков И.</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p align="right"><strong>Проверил:</strong></p>
+<p align="right">Доцент Пудов С.Г.</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
